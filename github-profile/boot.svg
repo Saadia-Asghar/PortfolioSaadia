@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="168" viewBox="0 0 760 168">
+  <rect width="760" height="168" rx="22" fill="#140f22"/>
+  <text x="24" y="28" fill="#ff8a55" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.6">BOOT SEQUENCE</text>
+
+  <g font-family="ui-monospace, monospace" font-size="15">
+    <text x="24" y="58" fill="#dff25a" clip-path="url(#b0)">hey, design desk is up</text>
+    <text x="24" y="84" fill="#f6f0e6" clip-path="url(#b1)" opacity="0.9">hey, the agents remember you</text>
+    <text x="24" y="110" fill="#f6f0e6" clip-path="url(#b2)" opacity="0.9">hey, the posters are ready</text>
+    <text x="24" y="136" fill="#ff8a55" clip-path="url(#b3)">hey, graphic tech marketing</text>
+  </g>
+
+  <clipPath id="b0"><rect height="168"><animate attributeName="width" values="0;320;320;0" keyTimes="0;0.12;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="b1"><rect height="168" width="0"><animate attributeName="width" values="0;0;340;340;0" keyTimes="0;0.16;0.3;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="b2"><rect height="168" width="0"><animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.34;0.5;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="b3"><rect height="168" width="0"><animate attributeName="width" values="0;0;420;420;0" keyTimes="0;0.54;0.72;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+
+  <rect x="24" y="122" width="2" height="16" fill="#dff25a">
+    <animate attributeName="x" values="24;430;430;24" keyTimes="0;0.72;0.92;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.7s" repeatCount="indefinite"/>
+  </rect>
+</svg>

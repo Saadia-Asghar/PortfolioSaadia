@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
+  <rect width="760" height="220" rx="28" fill="#140f22"/>
+  <text x="36" y="36" fill="#dff25a" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">SAADIA.OS · LIVE</text>
+  <circle cx="380" cy="118" r="78" fill="none" stroke="#dff25a" stroke-opacity="0.35" stroke-dasharray="4 6"/>
+  <circle cx="380" cy="118" r="46" fill="none" stroke="#ff6a2c" stroke-opacity="0.45"/>
+  <circle cx="380" cy="118" r="26" fill="#ff6a2c"/>
+  <text x="380" y="123" text-anchor="middle" fill="#1a1228" font-family="Georgia, serif" font-size="14">SA</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 380 118" to="360 380 118" dur="14s" repeatCount="indefinite"/>
+    <circle cx="380" cy="40" r="7" fill="#dff25a"/>
+    <text x="392" y="44" fill="#f6f0e6" font-family="ui-monospace, monospace" font-size="11">Design</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="120 380 118" to="480 380 118" dur="18s" repeatCount="indefinite"/>
+    <circle cx="380" cy="40" r="6" fill="#ff8a55"/>
+    <text x="392" y="44" fill="#f6f0e6" font-family="ui-monospace, monospace" font-size="11">UROG</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="240 380 118" to="600 380 118" dur="22s" repeatCount="indefinite"/>
+    <circle cx="380" cy="40" r="6" fill="#c9b6ff"/>
+    <text x="392" y="44" fill="#f6f0e6" font-family="ui-monospace, monospace" font-size="11">Canva</text>
+  </g>
+  <text x="36" y="196" fill="#f6f0e6" font-family="Georgia, serif" font-size="22">open to hire</text>
+  <text x="210" y="196" fill="#ff8a55" font-family="Georgia, serif" font-size="22">· design · agents · GIKI</text>
+  <circle cx="700" cy="188" r="5" fill="#dff25a">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
