@@ -8,6 +8,7 @@ const folios: { id: DeskChapter; title: string; line: string }[] = [
   { id: "product", title: "Product", line: "CallPilot, tickets, health records, and MoodMaze." },
   { id: "acm", title: "ACM GIKI", line: "Posters, a national competition, sponsors, induction." },
   { id: "mlsa", title: "MLSA", line: "Carousels, sessions, certificates, and signage." },
+  { id: "urog", title: "UROG", line: "Executive council reveal and research society posters." },
   { id: "premed", title: "PreMed.PK", line: "Three education decks from the design seat." },
 ];
 
@@ -35,12 +36,12 @@ export function DesignStudio() {
           index="02"
           kicker="Design"
           title="The creative desk, templates included."
-          copy="Product screens in Figma. Posters, decks, certificates, and signage from ACM, MLSA, and PreMed.PK."
+          copy="Product screens in Figma. Posters, decks, certificates, and signage from ACM, MLSA, UROG, and PreMed.PK."
         />
         <p className="type-stack type-ink mt-4 font-mono text-sm" aria-hidden>
-          <span className="type-line type-f">four collections. click one to open it.</span>
+          <span className="type-line type-f">five collections. click one to open it.</span>
         </p>
-        <p className="sr-only">four collections. click one to open it.</p>
+        <p className="sr-only">five collections. click one to open it.</p>
 
         <div className="mt-10 grid items-stretch gap-5 lg:grid-cols-[1.15fr_0.85fr]">
           <blockquote className="relative overflow-hidden rounded-[1.8rem] bg-[#140f22] p-7 text-[#f6f0e6] md:p-10">
@@ -105,10 +106,10 @@ export function DesignStudio() {
           <div>
             <h3 className="relative font-serif text-4xl leading-none">
               <input id="folio-closed" className="desk-radio" type="radio" name="folio" defaultChecked />
-              Four collections
+              Five collections
             </h3>
             <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#3d3650]">
-              Product, ACM, MLSA, and PreMed.PK. Each stack stays closed until it is opened.
+              Product, ACM, MLSA, UROG, and PreMed.PK. Each stack stays closed until it is opened.
             </p>
           </div>
           <label className="flex w-full max-w-xs flex-col gap-1.5 text-xs tracking-[0.14em] text-[#9a4318] uppercase" htmlFor="folio-search">
@@ -127,7 +128,7 @@ export function DesignStudio() {
           }}
         />
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {folios.map((folio) => {
             const pieces = templates.filter((item) => item.chapter === folio.id);
             const shots = pieces.filter((item) => item.image).slice(0, 3);

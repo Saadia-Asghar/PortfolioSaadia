@@ -487,6 +487,7 @@ a { transition: color 0.25s ease, text-decoration-color 0.25s ease; }
 .studio:has(#folio-product:checked) .folio-stage[data-folio="product"],
 .studio:has(#folio-acm:checked) .folio-stage[data-folio="acm"],
 .studio:has(#folio-mlsa:checked) .folio-stage[data-folio="mlsa"],
+.studio:has(#folio-urog:checked) .folio-stage[data-folio="urog"],
 .studio:has(#folio-premed:checked) .folio-stage[data-folio="premed"] {
   grid-template-rows: 1fr;
 }
@@ -914,6 +915,7 @@ body:has(#contact:target) .section-rail a[href="#contact"] .rail-dot {
   .studio:not(:has(#folio-product:checked)) .folio-stage[data-folio="product"],
   .studio:not(:has(#folio-acm:checked)) .folio-stage[data-folio="acm"],
   .studio:not(:has(#folio-mlsa:checked)) .folio-stage[data-folio="mlsa"],
+  .studio:not(:has(#folio-urog:checked)) .folio-stage[data-folio="urog"],
   .studio:not(:has(#folio-premed:checked)) .folio-stage[data-folio="premed"] {
     display: none;
   }
