@@ -28,6 +28,9 @@ export function Footer() {
           <a className="underline decoration-white/20 underline-offset-4 hover:text-[#f6f0e6]" href={person.github} target="_blank" rel="noreferrer">
             GitHub
           </a>
+          <a className="underline decoration-white/20 underline-offset-4 hover:text-[#f6f0e6]" href={person.site} target="_blank" rel="noreferrer">
+            portfoliosaadia.vercel.app
+          </a>
           <p>© 2026 Saadia Asghar</p>
         </div>
       </div>

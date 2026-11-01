@@ -25,16 +25,19 @@ const geistMono = Geist_Mono({
 
 const title = "Saadia Asghar — AI products, data science, and design";
 const description =
-  "Saadia Asghar is a data science undergraduate at GIKI. She builds AI products and designs the work around them. Open to graphic, technical, and marketing roles.";
+  "Saadia Asghar is a designer and engineer studying data science at GIKI. She designs brands, interfaces, and digital stories, then builds them with code.";
 
 export const metadata: Metadata = {
   title,
   description,
   authors: [{ name: "Saadia Asghar" }],
+  metadataBase: new URL("https://portfoliosaadia.vercel.app"),
+  alternates: { canonical: "/" },
   openGraph: {
     title,
     description,
     type: "website",
+    url: "https://portfoliosaadia.vercel.app/",
   },
 };
 
@@ -55,6 +58,7 @@ const jsonLd = {
     name: "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
   },
   sameAs: [
+    "https://portfoliosaadia.vercel.app/",
     "https://github.com/Saadia-Asghar",
     "https://www.linkedin.com/in/saadia-asghar",
     "https://www.instagram.com/saadiaasghar_",

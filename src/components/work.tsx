@@ -70,14 +70,16 @@ function ProjectCard({ project }: { project: Project }) {
         <p className="text-xs tracking-[0.16em] text-[#9a4318] uppercase">{project.place}</p>
         <h3 className="mt-2 font-serif text-4xl leading-none">{project.title}</h3>
         <p className="mt-3 text-sm leading-relaxed text-[#3d3650] md:text-base">{project.summary}</p>
-        <ul className="mt-4 space-y-2 text-sm leading-relaxed text-[#2a2540]">
-          {project.points.map((point) => (
-            <li key={point} className="flex gap-2">
-              <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#ff6a2c]" />
-              <span>{point}</span>
-            </li>
-          ))}
-        </ul>
+        {project.points.length > 0 ? (
+          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-[#2a2540]">
+            {project.points.map((point) => (
+              <li key={point} className="flex gap-2">
+                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#ff6a2c]" />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         <div className="mt-5 flex flex-wrap gap-2">
           {project.stack.map((item) => (
             <span key={item} className="rounded-full bg-[#1a1228]/5 px-2.5 py-1 text-xs">

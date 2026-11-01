@@ -11,6 +11,7 @@ export const person = {
   dates: "Sept 2024 – June 2028",
   github: "https://github.com/Saadia-Asghar",
   linkedin: "https://www.linkedin.com/in/saadia-asghar",
+  site: "https://portfoliosaadia.vercel.app/",
   instagram: "https://www.instagram.com/saadiaasghar_",
   instagramHandle: "@saadiaasghar_",
   resume: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Saadia-Asghar-Resume.pdf`,
@@ -120,9 +121,7 @@ export const projects: Project[] = [
     place: "1st · Product design · NSTP",
     summary:
       "First in product design for a high-fidelity immersive prototype: people show up inside the scene, and the story is the interface.",
-    points: [
-      "The public deck from the same event is Aegis-Care, a blink-to-speech concept for patients who cannot speak.",
-    ],
+    points: [],
     stack: ["Figma", "Prototyping", "Immersive UI"],
     live: "https://vyrothon-2026-aegiscare-pitch.vercel.app",
     liveLabel: "Deck",
@@ -291,13 +290,6 @@ export const roles = [
       "AI, data, and automation opportunities carried back onto campus, plus the in-person Canva workshop for their Islamabad team.",
   },
   {
-    org: "Google Developer Group",
-    title: "Core team · GIKI",
-    when: "November 2025 – present",
-    detail:
-      "Workshops and industry sessions on AI and web, with practitioners from companies students do not otherwise meet on a Tuesday.",
-  },
-  {
     org: "Hult Prize, GIKI",
     title: "Sponsorship Lead",
     when: "October 2026 – present",
@@ -320,6 +312,7 @@ export const roles = [
 ] as const;
 
 export const earlierRoles = [
+  "GDGoC GIKI · core team · November 2025 – ended",
   "AWS Outreach Lead, GIKI · August 2026 – October 2026",
   "ACM GIKI · design, marketing, and workshop support",
   "Devsinc campus ambassador · Feb 2025 – May 2026",

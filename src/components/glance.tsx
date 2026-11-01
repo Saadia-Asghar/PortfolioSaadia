@@ -68,9 +68,9 @@ export function Glance() {
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <div className="max-w-3xl">
           <p className="font-mono text-xs tracking-[0.22em] text-[#9a4318] uppercase">Overview</p>
-          <h2 className="mt-3 font-serif text-4xl leading-[0.95] sm:text-5xl md:text-6xl">Two practices. Three kinds of roles.</h2>
+          <h2 className="mt-3 font-serif text-4xl leading-[0.95] sm:text-5xl md:text-6xl">Somewhere between logic and aesthetics.</h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#3d3650] md:text-lg">
-            {person.name} is a {person.degree} student at {person.school}, class of 2028, based in {person.location}. One side builds the agent and the product. The other designs the posters, decks, and prototypes. Open to graphic roles, technical roles, and marketing roles.
+            Designer and engineer. I study data science at {person.school} and design brands, interfaces, and digital stories, then build them with code. Learning is part of the practice. The work can be a brand, a product, or the story around both. Class of 2028, {person.location}.
           </p>
         </div>
         <TwoSides />

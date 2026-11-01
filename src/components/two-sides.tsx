@@ -56,7 +56,7 @@ export function TwoSides() {
       </div>
 
       <div className="mt-4 flex flex-col gap-3 rounded-[1.6rem] border border-[#1a1228]/10 bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-serif text-2xl leading-none">Open to all three</p>
+        <p className="font-serif text-2xl leading-none">Learning is part of the work.</p>
         <div className="flex flex-wrap gap-2">
           {lanes.map((lane) => (
             <a key={lane.label} href={lane.href} className={`lane-chip ${lane.tone}`}>

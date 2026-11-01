@@ -95,9 +95,8 @@ export function Hero() {
             <span className="block italic text-[#ff8a55]">Asghar</span>
           </h1>
           <p className="rise rise-3 mt-6 max-w-xl text-lg leading-relaxed text-[#f6f0e6]/80 sm:text-xl">
-            I build the agent and I design the thing people look at.
-            Data science at GIKI. AI at Najoomi. Design at PreMed.PK.
-            Open to graphic, technical, and marketing roles.
+            Designer and engineer, somewhere between logic and aesthetics.
+            I study data science at GIKI and design brands, interfaces, and digital stories, then build them with code.
           </p>
           <div className="type-stack mt-5 text-sm text-[#dff25a] sm:text-base" aria-hidden>
             <p className="type-line type-a">posters, decks, and prototypes</p>

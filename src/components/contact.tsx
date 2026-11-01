@@ -38,7 +38,7 @@ export function Contact() {
             <span className="type-line type-e">saadia is typing a reply</span>
           </p>
           <p className="mt-5 max-w-md text-base leading-relaxed text-[#f6f0e6]/75">
-            Graphic roles, technical roles, and marketing roles. Agents, full-stack builds, posters and decks, or the campaign around them. Remote, hybrid, or on-site in Pakistan.
+            Learning is already part of how I work. A brand, an interface, an agent, or the campaign around them. Remote, hybrid, or on-site in Pakistan.
           </p>
           <ul className="mt-8 space-y-2 text-sm">
             <li>
@@ -59,6 +59,11 @@ export function Contact() {
             <li>
               <a className="underline decoration-white/30 underline-offset-4" href={person.github} target="_blank" rel="noreferrer">
                 GitHub
+              </a>
+            </li>
+            <li>
+              <a className="underline decoration-white/30 underline-offset-4" href={person.site} target="_blank" rel="noreferrer">
+                portfoliosaadia.vercel.app
               </a>
             </li>
             <li>
