@@ -8,7 +8,7 @@ const folios: { id: DeskChapter; title: string; line: string }[] = [
   { id: "product", title: "Product", line: "CallPilot, tickets, health records, and MoodMaze." },
   { id: "acm", title: "ACM GIKI", line: "Posters, a national competition, sponsors, induction." },
   { id: "mlsa", title: "MLSA", line: "Carousels, sessions, certificates, and signage." },
-  { id: "urog", title: "UROG", line: "Executive council reveal and research society posters." },
+  { id: "urog", title: "UROG", line: "Council reveal, welcome, inductions, and Research 201." },
   { id: "premed", title: "PreMed.PK", line: "Three education decks from the design seat." },
 ];
 
@@ -196,9 +196,11 @@ export function DesignStudio() {
                           <p className="text-[11px] tracking-[0.16em] text-[#9a4318] uppercase">{item.tool}</p>
                           <h3 className="mt-1 font-serif text-3xl leading-none">{item.title}</h3>
                           <p className="mt-2 text-sm text-[#3d3650]">{item.subtitle}</p>
-                          <a className="mt-3 inline-flex items-center gap-1 text-sm font-medium underline decoration-[#ff6a2c] underline-offset-4" href={item.href} target="_blank" rel="noreferrer">
-                            Open in {item.tool} <ArrowUpRight className="size-3.5" />
-                          </a>
+                          {item.href ? (
+                            <a className="mt-3 inline-flex items-center gap-1 text-sm font-medium underline decoration-[#ff6a2c] underline-offset-4" href={item.href} target="_blank" rel="noreferrer">
+                              Open in {item.tool} <ArrowUpRight className="size-3.5" />
+                            </a>
+                          ) : null}
                         </div>
                       </article>
                     ))}
@@ -237,14 +239,16 @@ export function DesignStudio() {
                 <Stationery item={item.title} tool={item.tool} />
               )}
               {item.impact ? <p className="mt-4 text-sm leading-relaxed text-[#3d3650]">{item.impact}</p> : null}
-              <a
-                className="mt-4 inline-flex items-center gap-1 text-sm font-medium underline decoration-[#ff6a2c] underline-offset-4"
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Open in {item.tool} <ArrowUpRight className="size-3.5" />
-              </a>
+              {item.href ? (
+                <a
+                  className="mt-4 inline-flex items-center gap-1 text-sm font-medium underline decoration-[#ff6a2c] underline-offset-4"
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open in {item.tool} <ArrowUpRight className="size-3.5" />
+                </a>
+              ) : null}
             </div>
           </div>
         </Fragment>
