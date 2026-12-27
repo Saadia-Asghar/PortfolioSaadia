@@ -88,22 +88,22 @@ export function Hero() {
         <div className="min-w-0">
           <p className="rise pill-glow mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] tracking-[0.16em] text-[#dff25a] uppercase sm:text-xs">
             <span className="pulse-dot size-2 rounded-full bg-[#dff25a]" />
-            Graphic · tech · marketing
+            Open to remote, on-site, research
           </p>
           <h1 className="rise rise-2 font-serif text-[3.6rem] leading-[0.86] tracking-tight text-[#f6f0e6] min-[400px]:text-[4.2rem] sm:text-8xl lg:text-[6.4rem] xl:text-[7.4rem]">
             Saadia
             <span className="block italic text-[#ff8a55]">Asghar</span>
           </h1>
           <p className="rise rise-3 mt-6 max-w-xl text-lg leading-relaxed text-[#f6f0e6]/80 sm:text-xl">
-            Designer and engineer, somewhere between logic and aesthetics.
-            I study data science at GIKI and design brands, interfaces, and digital stories, then build them with code.
+            I build AI products: voice agents, retrieval systems, and the full-stack apps around them.
+            When I see a problem, I can&apos;t leave it alone. So I build the solution.
           </p>
           <div className="type-stack mt-5 text-sm text-[#dff25a] sm:text-base" aria-hidden>
-            <p className="type-line type-a">posters, decks, and prototypes</p>
+            <p className="type-line type-a">voice agents that take orders</p>
             <p className="type-line type-b">agents that remember you</p>
             <p className="type-line type-c">then a product you can click</p>
           </div>
-          <p className="sr-only">posters, decks, and prototypes. agents that remember you. then a product you can click.</p>
+          <p className="sr-only">voice agents that take orders. agents that remember you. then a product you can click.</p>
           <div className="rise rise-4 mt-8 flex flex-col gap-3 sm:flex-row">
             <Button
               nativeButton={false}
@@ -114,11 +114,11 @@ export function Hero() {
             </Button>
             <Button
               nativeButton={false}
-              render={<a href="#design" />}
+              render={<a href="#work" />}
               variant="outline"
               className="h-12 rounded-full border-white/20 bg-transparent px-6 text-base text-[#f6f0e6] hover:bg-white/10 hover:text-[#f6f0e6]"
             >
-              Design desk
+              See technical work
             </Button>
             <Button
               nativeButton={false}
@@ -130,7 +130,7 @@ export function Hero() {
             </Button>
           </div>
           <p className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm text-[#dff25a]">
-            <a className="underline decoration-[#dff25a]/40 underline-offset-4" href="#review">Overview</a>
+            <a className="underline decoration-[#dff25a]/40 underline-offset-4" href="#review">Search my skills</a>
             <a className="underline decoration-[#dff25a]/40 underline-offset-4" href="#work">Products</a>
             <a className="underline decoration-[#dff25a]/40 underline-offset-4" href="#skills">All skills</a>
           </p>

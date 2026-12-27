@@ -240,7 +240,7 @@
 .type-a { animation: type-a 1.7s steps(30, end) 0.35s forwards, caret 0.75s step-end 0.35s 2; }
 .type-b { animation: type-b 1.5s steps(24, end) 2.2s forwards, caret 0.75s step-end 2.2s 2; }
 .type-c { animation: type-c 1.7s steps(28, end) 3.9s forwards, caret 0.75s step-end 3.9s infinite; }
-.type-d { animation: type-d 2.4s steps(45, end) 0.2s forwards, caret 0.75s step-end 2.7s infinite; }
+.type-d { animation: type-d 2.4s steps(36, end) 0.2s forwards, caret 0.75s step-end 2.7s infinite; }
 .type-e { animation: type-e 1.8s steps(24, end) 0.3s forwards, caret 0.75s step-end 2.2s infinite; }
 .type-f { animation: type-f 2.2s steps(39, end) 0.25s forwards, caret 0.75s step-end 2.6s infinite; }
 .type-ink .type-line { border-right-color: #ff6a2c; color: #9a4318; }
@@ -516,7 +516,6 @@ a { transition: color 0.25s ease, text-decoration-color 0.25s ease; }
   display: none;
 }
 .sheet[data-miss],
-.find-row[data-miss],
 .skill-card[data-miss],
 [data-skill-group][data-miss] { display: none; }
 .review-card,
@@ -534,8 +533,9 @@ a { transition: color 0.25s ease, text-decoration-color 0.25s ease; }
 .pillar-1 { animation: floaty 8s ease-in-out infinite reverse; }
 .pillar-2 { animation: floaty 6.4s ease-in-out infinite; }
 .pillar-3 { animation: floaty 7.6s ease-in-out infinite reverse; }
-.review-index summary { list-style: none; }
-.review-index summary::-webkit-details-marker { display: none; }
+/* Instagram's embed is a 56px header above a 4:5 cover. */
+.reel-frame { container-type: inline-size; }
+.reel-frame iframe { height: calc(56px + 125cqw); }
 section[id],
 div[id] { scroll-margin-top: 8.75rem; }
 @media (min-width: 1280px) {
@@ -850,7 +850,7 @@ body:has(#contact:target) .section-rail a[href="#contact"] .rail-dot {
 @keyframes type-a { to { width: 30ch; } }
 @keyframes type-b { to { width: 24ch; } }
 @keyframes type-c { to { width: 28ch; } }
-@keyframes type-d { to { width: 45ch; } }
+@keyframes type-d { to { width: 36ch; } }
 @keyframes type-e { to { width: 24ch; } }
 @keyframes type-f { to { width: 39ch; } }
 @keyframes caret {

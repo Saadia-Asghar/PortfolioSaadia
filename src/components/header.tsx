@@ -2,12 +2,12 @@ import { Button } from "@/components/ui/button";
 import { person } from "@/lib/profile";
 
 const links = [
-  { href: "#review", label: "Overview" },
+  { href: "#review", label: "Search" },
   { href: "#work", label: "Work" },
+  { href: "#research", label: "Research" },
+  { href: "#experience", label: "Experience" },
   { href: "#design", label: "Design" },
   { href: "#reels", label: "Reels" },
-  { href: "#experience", label: "Experience" },
-  { href: "#research", label: "Research" },
   { href: "#roles", label: "Roles" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Hire" },

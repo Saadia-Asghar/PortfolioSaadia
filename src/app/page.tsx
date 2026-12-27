@@ -1,3 +1,4 @@
+import { Availability } from "@/components/availability";
 import { Contact } from "@/components/contact";
 import { DesignStudio } from "@/components/design-studio";
 import { Experience } from "@/components/experience";
@@ -29,14 +30,15 @@ export default function Home() {
       <SectionRail />
       <main>
         <Hero />
+        <Availability />
         <Glance />
         <Marquee />
         <Medals />
         <Work />
+        <Research />
+        <Experience />
         <DesignStudio />
         <Reels />
-        <Experience />
-        <Research />
         <Roles />
         <Skills />
         <Contact />

@@ -33,7 +33,7 @@ export function DesignStudio() {
 
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <SectionIntro
-          index="02"
+          index="04"
           kicker="Design"
           title="The creative desk, templates included."
           copy="Product screens in Figma. Posters, decks, certificates, and signage from ACM, MLSA, UROG, and PreMed.PK."

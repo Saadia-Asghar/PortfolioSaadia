@@ -6,7 +6,7 @@ export function Experience() {
     <section id="experience" className="bg-[#1a1228] py-20 text-[#f6f0e6] md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionIntro
-          index="04"
+          index="03"
           kicker="Experience"
           tone="dark"
           title="Internship, design, a fellowship, and campus software."

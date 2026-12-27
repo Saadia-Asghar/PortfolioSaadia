@@ -29,7 +29,7 @@ export function Contact() {
     <section id="contact" className="bg-[#140f22] py-20 text-[#f6f0e6] md:py-28">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 md:px-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
-          <p className="font-mono text-xs tracking-[0.22em] text-[#dff25a] uppercase">07 — Hire</p>
+          <p className="font-mono text-xs tracking-[0.22em] text-[#dff25a] uppercase">08 — Hire</p>
           <h2 className="mt-3 font-serif text-5xl leading-[0.9] sm:text-6xl md:text-7xl">
             Bring a problem.
             <span className="block italic text-[#ff8a55]">I will ship into it.</span>
@@ -38,7 +38,7 @@ export function Contact() {
             <span className="type-line type-e">saadia is typing a reply</span>
           </p>
           <p className="mt-5 max-w-md text-base leading-relaxed text-[#f6f0e6]/75">
-            Learning is already part of how I work. A brand, an interface, an agent, or the campaign around them. Remote, hybrid, or on-site in Pakistan.
+            An AI agent, a full-stack product, a research question, or the design around them. Remote or on-site, in Pakistan or abroad.
           </p>
           <ul className="mt-8 space-y-2 text-sm">
             <li>

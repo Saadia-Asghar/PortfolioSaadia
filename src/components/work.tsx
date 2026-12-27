@@ -124,7 +124,7 @@ export function SectionIntro({
       <p className={`section-kicker font-mono text-xs tracking-[0.22em] uppercase ${kickerColor}`}>
         {index} — {kicker}
       </p>
-      <h2 className="mt-3 font-serif text-4xl leading-[0.95] tracking-tight sm:text-5xl md:text-6xl">{title}</h2>
+      <h2 className="mt-3 font-serif text-4xl leading-[0.95] tracking-tight text-balance sm:text-5xl md:text-6xl">{title}</h2>
       <p className={`mt-4 max-w-2xl text-base leading-relaxed md:text-lg ${copyColor}`}>{copy}</p>
     </div>
   );

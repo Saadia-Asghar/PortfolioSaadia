@@ -23,13 +23,14 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const title = "Saadia Asghar — AI products, data science, and design";
+const title = "Saadia Asghar | AI product builder, open to remote and on-site roles";
 const description =
-  "Saadia Asghar is a designer and engineer studying data science at GIKI. She designs brands, interfaces, and digital stories, then builds them with code.";
+  "Saadia Asghar builds AI agents, RAG systems, and full-stack products with Python, Next.js, and AWS. 1st at AWSome Build, Top 10 at MIT Hack-Nation. Based in Islamabad, open to remote, on-site, and research roles in Pakistan and abroad.";
 
 export const metadata: Metadata = {
   title,
   description,
+  keywords: ["Saadia Asghar", "AI engineer in Pakistan", "AI agents", "RAG", "knowledge graphs", "Next.js developer", "AWS", "data science", "product design", "Islamabad", "GIKI", "remote"],
   authors: [{ name: "Saadia Asghar" }],
   metadataBase: new URL("https://portfoliosaadia.vercel.app"),
   alternates: { canonical: "/" },
@@ -47,7 +48,10 @@ const jsonLd = {
   name: "Saadia Asghar",
   email: "mailto:saadianigah@gmail.com",
   telephone: "+92-315-912-7771",
-  jobTitle: "Data Science Undergraduate",
+  jobTitle: "AI Product Builder",
+  description,
+  knowsAbout: ["AI agents", "Retrieval-augmented generation", "Knowledge graphs", "Python", "SQL", "React", "Next.js", "TypeScript", "AWS", "Azure", "Data science", "Product design", "Video editing"],
+  seeks: { "@type": "Demand", description: "Remote, on-site, and research roles in AI and product, in Pakistan or abroad" },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Islamabad",
