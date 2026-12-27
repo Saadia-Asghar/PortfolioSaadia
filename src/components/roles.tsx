@@ -6,7 +6,7 @@ export function Roles() {
     <section id="roles" className="border-t border-[#1a1228]/10 bg-[#efe6d4] py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionIntro
-          index="05"
+          index="06"
           kicker="Leadership"
           title="The room still needs someone to run it."
           copy="A marketing directorship, campus ambassadorships, a sponsorship seat, and a community I started because events kept ending too soon."

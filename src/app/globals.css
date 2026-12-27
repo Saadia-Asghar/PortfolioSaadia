@@ -203,6 +203,7 @@
 .medal-3 { background: #c9b6ff; }
 .medal-4 { background: #ffd7a8; }
 .medal-5 { background: #b7f0c8; }
+.medal-6 { background: #fffaf3; }
 
 .marquee { overflow: hidden; }
 .marquee-track {
@@ -268,6 +269,7 @@ a { transition: color 0.25s ease, text-decoration-color 0.25s ease; }
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+.scene-voice { height: 100%; min-height: 270px; background: linear-gradient(160deg, #0f7a59, #073a2b); }
 .scene-skill { background: radial-gradient(circle at 20% 20%, #3a2468, #140f22 70%); }
 .scene-call { background: linear-gradient(160deg, #241433, #0e1c28); }
 .scene-eco { background: linear-gradient(180deg, #d7eccf, #8fb984); }

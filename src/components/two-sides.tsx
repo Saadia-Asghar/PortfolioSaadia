@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const techLayers = [
-  { kicker: "Agents", title: "Najoomi", note: "Memory, RAG, real conversations" },
+  { kicker: "Voice", title: "Awaaz Order", note: "1st · AWSome Build" },
   { kicker: "Products", title: "CallPilot", note: "Top 10 · MIT Hack-Nation" },
-  { kicker: "Data", title: "Skill Issue", note: "2nd · Hack@GIKI" },
+  { kicker: "Learning", title: "Skill Issue", note: "2nd · Hack@GIKI" },
 ];
 
 const designLayers = [

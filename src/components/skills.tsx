@@ -7,7 +7,7 @@ export function Skills() {
     <section id="skills" className="overflow-hidden border-t border-[#1a1228]/10 bg-[#e7f2ea] py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionIntro
-          index="06"
+          index="07"
           kicker="Skills"
           title="Every skill, and the work that proves it."
           copy="Each one is tied to a product, a research note, a template, or a role."

@@ -8,6 +8,7 @@ import { Hero } from "@/components/hero";
 import { Marquee } from "@/components/marquee";
 import { Medals } from "@/components/medals";
 import { Progress } from "@/components/progress";
+import { Reels } from "@/components/reels";
 import { Research } from "@/components/research";
 import { Roles } from "@/components/roles";
 import { SectionRail } from "@/components/section-rail";
@@ -33,6 +34,7 @@ export default function Home() {
         <Medals />
         <Work />
         <DesignStudio />
+        <Reels />
         <Experience />
         <Research />
         <Roles />

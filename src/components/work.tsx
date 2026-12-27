@@ -13,10 +13,10 @@ export function Work() {
         index="01"
         kicker="Selected work"
         title="Podiums with a product behind them."
-        copy="Skill Issue, CallPilot, EcoBite, ChainTicket, and Vyrothon, plus the smaller tools built between competitions."
+        copy="Awaaz Order, Skill Issue, CallPilot, EcoBite, ChainTicket, and Vyrothon, plus the smaller tools built between competitions."
       />
       <p className="type-stack type-ink mt-4 font-mono text-sm" aria-hidden>
-        <span className="type-line type-d">skill issue, callpilot, ecobite, chainticket.</span>
+        <span className="type-line type-d">awaaz order, skill issue, callpilot.</span>
       </p>
       <div className="mt-12 grid min-w-0 gap-5 lg:grid-cols-12">
         {projects.map((project) => (
@@ -63,7 +63,7 @@ function ProjectCard({ project }: { project: Project }) {
       onMouseLeave={() => {
         if (card.current) card.current.style.transform = "";
       }}
-      className={`${project.span} tilt-card flex flex-col overflow-hidden rounded-[2rem] border border-[#1a1228]/10 bg-[#fffaf3]`}
+      className={`${project.span} tilt-card flex flex-col ${project.scene === "voice" ? "lg:grid lg:grid-cols-2" : ""} overflow-hidden rounded-[2rem] border border-[#1a1228]/10 bg-[#fffaf3]`}
     >
       <Diorama scene={project.scene} />
       <div className="flex flex-1 flex-col p-5 md:p-6">

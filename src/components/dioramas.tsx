@@ -1,4 +1,5 @@
 export function Diorama({ scene }: { scene: string }) {
+  if (scene === "voice") return <VoiceScene />;
   if (scene === "skill") return <SkillScene />;
   if (scene === "call") return <CallScene />;
   if (scene === "eco") return <EcoScene />;
@@ -6,6 +7,36 @@ export function Diorama({ scene }: { scene: string }) {
   if (scene === "vyro") return <VyroScene />;
   if (scene === "silo") return <SiloScene />;
   return <MoodScene />;
+}
+
+function VoiceScene() {
+  return (
+    <div className="scene scene-voice" aria-hidden>
+      <div className="scene-label">live sketch</div>
+      <div className="flex h-full flex-col justify-center gap-4 p-5 pt-12">
+        <div className="flex h-12 w-fit items-center gap-1 rounded-2xl rounded-bl-sm bg-[#d8f5c4] px-4">
+          {Array.from({ length: 22 }).map((_, index) => (
+            <span
+              key={index}
+              className="wave-bar w-1 rounded-full bg-[#0b5b43]"
+              style={{ animationDelay: `${index * 0.07}s` }}
+            />
+          ))}
+        </div>
+        <div className="ml-auto w-full max-w-64 rounded-2xl rounded-br-sm bg-[#fffaf3] p-4 text-sm text-[#1a1228]">
+          <p className="flex justify-between">
+            <span>Chai</span>
+            <span>2 cartons</span>
+          </p>
+          <p className="mt-1 flex justify-between">
+            <span>Ghee</span>
+            <span>5 kg</span>
+          </p>
+          <p className="mt-3 rounded-full bg-[#dff25a] py-1.5 text-center font-medium">Approve order</p>
+        </div>
+      </div>
+    </div>
+  );
 }
 
 function SkillScene() {

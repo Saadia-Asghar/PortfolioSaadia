@@ -18,6 +18,7 @@ export const person = {
 } as const;
 
 export const marquee = [
+  "1st · AWSome Build Hackathon",
   "AI intern at Najoomi",
   "Top 10 · MIT Hack-Nation",
   "2nd · Hack@GIKI",
@@ -44,10 +45,27 @@ export type Project = {
   liveLabel?: string;
   code?: string;
   span: string;
-  scene: "skill" | "call" | "eco" | "ticket" | "vyro" | "silo" | "mood";
+  scene: "voice" | "skill" | "call" | "eco" | "ticket" | "vyro" | "silo" | "mood";
 };
 
 export const projects: Project[] = [
+  {
+    slug: "awaaz-order",
+    title: "Awaaz Order",
+    place: "1st · AWSome Build Hackathon · December 2026",
+    summary:
+      "Corner shops order stock by WhatsApp voice note, and someone at the wholesaler types each one out by hand. Awaaz Order turns the note into an order the owner approves in one tap.",
+    points: [
+      "Understands spoken Urdu and Punjabi, matched against that wholesaler's own catalogue.",
+      "Checks prices and stock. Nothing can be approved while a line is missing or out of stock.",
+      "Drafts reorder and payment reminders. The owner approves each one before it goes out.",
+    ],
+    stack: ["AWS Lambda", "Bedrock", "Transcribe", "DynamoDB", "S3", "Node.js"],
+    live: "https://lqlx5dxw3omdqb7lgrrcoeza7q0jkoja.lambda-url.ap-southeast-2.on.aws/",
+    code: "https://github.com/Saadia-Asghar/awaazorder",
+    span: "lg:col-span-12",
+    scene: "voice",
+  },
   {
     slug: "skill-issue",
     title: "Skill Issue",
@@ -162,6 +180,11 @@ export const projects: Project[] = [
 
 export const moreWork = [
   {
+    title: "CampusKit",
+    detail: "Game-night kits for GIKI hostels. See what is free, book a slot, or build your own box.",
+    href: "https://github.com/Saadia-Asghar/Campuskit",
+  },
+  {
     title: "Darzi Khata",
     detail: "Offline-first ledger for a Pakistani tailor. Urdu and English, and it still works when the connection does not.",
     href: "https://github.com/Saadia-Asghar/darzi-khata",
@@ -254,6 +277,8 @@ export const experience = [
       "The long campus thread: events, the look of the club, and software the university actually opens.",
     points: [
       "Built a research dashboard for ORIC GIKI so faculty work is something you can look up, not a folder of spreadsheets.",
+      "Built the padel court screens for GIKI Wallet with the dev team: bookings, cancellation with a refund breakdown, and transaction history.",
+      "Edit reels for the club, including the GIKI Alumni Reunion interviews.",
       "Head of Marketing from September 2026, after a year of campaigns, sponsorship outreach, and event promotion.",
       "Supported Micathon and the Islamabad edition of HackSummer alongside the Replit ambassador work.",
     ],
@@ -339,7 +364,7 @@ export const skillGroups = [
   },
   {
     label: "Cloud & build",
-    items: ["Azure", "Supabase", "Firebase", "Node.js", "Express", "Git", "GitHub"],
+    items: ["AWS", "Azure", "Supabase", "Firebase", "Node.js", "Express", "Git", "GitHub"],
   },
   {
     label: "Design",

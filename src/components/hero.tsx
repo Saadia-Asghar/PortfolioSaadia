@@ -36,8 +36,8 @@ const stickers: {
     tone: "bg-[#f6f0e6] text-[#1a1228]",
   },
   {
-    label: "2nd place",
-    note: "Hack@GIKI",
+    label: "1st place",
+    note: "AWSome Build",
     className: "float-c",
     depth: 26,
     top: "56%",

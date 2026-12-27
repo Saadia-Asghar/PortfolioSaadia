@@ -1,6 +1,7 @@
 import { templates } from "@/lib/design";
 import { certifications, experience, moreWork, person, projects, roles } from "@/lib/profile";
 import { TwoSides } from "@/components/two-sides";
+import { reels } from "@/lib/reels";
 import { skills } from "@/lib/skills";
 
 type Entry = { kind: string; title: string; detail: string; href: string };
@@ -8,13 +9,15 @@ type Entry = { kind: string; title: string; detail: string; href: string };
 const routes = [
   { href: "#work", index: "01", label: "Work", detail: "Live products and the hackathon builds behind them." },
   { href: "#design", index: "02", label: "Design", detail: "Figma files and Canva templates you can open." },
-  { href: "#experience", index: "03", label: "Experience", detail: "Najoomi, UROG, Comebck, PreMed.PK, Microsoft Club." },
-  { href: "#research", index: "04", label: "Research", detail: "Knowledge graphs and hallucination in multi-hop questions." },
-  { href: "#roles", index: "05", label: "Roles", detail: "Marketing, ambassadorships, and the rest of the campus seats." },
-  { href: "#skills", index: "06", label: "Skills", detail: "Every tool, with the project that proves it." },
+  { href: "#reels", index: "03", label: "Reels", detail: "Interview edits for Microsoft Club GIKI, with the credit on each caption." },
+  { href: "#experience", index: "04", label: "Experience", detail: "Najoomi, UROG, Comebck, PreMed.PK, Microsoft Club." },
+  { href: "#research", index: "05", label: "Research", detail: "Knowledge graphs and hallucination in multi-hop questions." },
+  { href: "#roles", index: "06", label: "Roles", detail: "Marketing, ambassadorships, and the rest of the campus seats." },
+  { href: "#skills", index: "07", label: "Skills", detail: "Every tool, with the project that proves it." },
 ];
 
 const proofs = [
+  { href: "#work", kicker: "1st", title: "AWSome Build", detail: "Awaaz Order" },
   { href: "#work", kicker: "Top 10", title: "MIT Hack-Nation", detail: "CallPilot" },
   { href: "#work", kicker: "2nd", title: "Hack@GIKI", detail: "Skill Issue" },
   { href: "#design", kicker: "1st", title: "Vyrothon design", detail: "Product prototype" },
@@ -37,6 +40,7 @@ function entries(): Entry[] {
       detail: `${item.tool}. ${item.subtitle}`,
       href: "#design",
     })),
+    ...reels.map((reel) => ({ kind: "Reel", title: reel.title, detail: reel.guest, href: reel.href })),
     ...experience.map((job) => ({
       kind: "Experience",
       title: `${job.role}, ${job.org}`,
@@ -100,7 +104,7 @@ export function Glance() {
           </div>
         </dl>
 
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {proofs.map((proof) => (
             <a key={proof.title} href={proof.href} className="review-card rounded-3xl bg-[#f4efe4] p-4">
               <p className="font-mono text-[11px] tracking-[0.16em] text-[#9a4318] uppercase">{proof.kicker}</p>

@@ -6,7 +6,7 @@ export function Research() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:px-8 lg:grid-cols-2">
       <div>
         <SectionIntro
-          index="04"
+          index="05"
           kicker="Research"
           title="Make the model admit what it does not know."
           copy="Ongoing work with Prof. Shahab Ansari, alongside Zakarya Ahmad. The question is how knowledge graphs change hallucination in multi-hop question answering."
