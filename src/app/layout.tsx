@@ -39,7 +39,9 @@ export const metadata: Metadata = {
     description,
     type: "website",
     url: "https://portfoliosaadia.vercel.app/",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Saadia Asghar, open to remote, on-site, and research roles" }],
   },
+  twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
 };
 
 const jsonLd = {

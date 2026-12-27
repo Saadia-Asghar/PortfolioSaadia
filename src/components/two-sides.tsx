@@ -13,8 +13,9 @@ const designLayers = [
 ];
 
 const lanes = [
-  { href: "#design", label: "Graphic roles", tone: "bg-[#ff6a2c] text-[#1a1228]" },
   { href: "#work", label: "Tech roles", tone: "bg-[#140f22] text-[#f6f0e6]" },
+  { href: "#research", label: "Research roles", tone: "bg-[#c9b6ff] text-[#1a1228]" },
+  { href: "#design", label: "Graphic roles", tone: "bg-[#ff6a2c] text-[#1a1228]" },
   { href: "#roles", label: "Marketing roles", tone: "bg-[#dff25a] text-[#1a1228]" },
 ];
 
@@ -56,7 +57,7 @@ export function TwoSides() {
       </div>
 
       <div className="mt-4 flex flex-col gap-3 rounded-[1.6rem] border border-[#1a1228]/10 bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-serif text-2xl leading-none">Learning is part of the work.</p>
+        <p className="font-serif text-2xl leading-none">Jump to the role you are hiring for.</p>
         <div className="flex flex-wrap gap-2">
           {lanes.map((lane) => (
             <a key={lane.label} href={lane.href} className={`lane-chip ${lane.tone}`}>

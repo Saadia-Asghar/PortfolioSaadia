@@ -7,14 +7,6 @@ import { reels } from "@/lib/reels";
 import { skills } from "@/lib/skills";
 
 
-const proofs = [
-  { href: "#work", kicker: "1st", title: "AWSome Build", detail: "Awaaz Order" },
-  { href: "#work", kicker: "Top 10", title: "MIT Hack-Nation", detail: "CallPilot" },
-  { href: "#work", kicker: "2nd", title: "Hack@GIKI", detail: "Skill Issue" },
-  { href: "#design", kicker: "1st", title: "Vyrothon design", detail: "Product prototype" },
-  { href: "#experience", kicker: "#1", title: "Comebck cohort", detail: "Sweet Tooth" },
-];
-
 function entries(): Entry[] {
   const list: Entry[] = [
     ...strengths.map((item) => ({
@@ -30,7 +22,7 @@ function entries(): Entry[] {
       kind: "Project",
       title: project.title,
       detail: `${project.place}. ${project.stack.join(", ")}`,
-      href: "#work",
+      href: `#${project.slug}`,
     })),
     ...moreWork.map((item) => ({ kind: "Project", title: item.title, detail: item.detail, href: item.href })),
     ...templates.map((item) => ({
@@ -95,16 +87,6 @@ export function Glance() {
               </li>
             ))}
           </ul>
-        </div>
-
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-          {proofs.map((proof) => (
-            <a key={proof.title} href={proof.href} className="review-card rounded-3xl bg-[#f4efe4] p-4">
-              <p className="font-mono text-[11px] tracking-[0.16em] text-[#9a4318] uppercase">{proof.kicker}</p>
-              <p className="mt-2 font-serif text-2xl leading-none">{proof.title}</p>
-              <p className="mt-2 text-sm text-[#3d3650]">{proof.detail}</p>
-            </a>
-          ))}
         </div>
 
         <TwoSides />

@@ -20,8 +20,8 @@ export const strengths: Strength[] = [
     line: "Agents that take an order, make a call, or remember a conversation, with a person approving what matters.",
     tools: ["Amazon Bedrock", "Gemini", "ElevenLabs", "Tool calling", "Agent memory"],
     proof: [
-      { label: "Awaaz Order, 1st at AWSome Build", href: "#work" },
-      { label: "CallPilot, Top 10 at MIT Hack-Nation", href: "#work" },
+      { label: "Awaaz Order, 1st at AWSome Build", href: "#awaaz-order" },
+      { label: "CallPilot, Top 10 at MIT Hack-Nation", href: "#callpilot" },
     ],
   },
   {
@@ -38,7 +38,7 @@ export const strengths: Strength[] = [
     line: "From the first screen to the database, live and open to try.",
     tools: ["Next.js", "React", "TypeScript", "Node.js", "Supabase", "Postgres"],
     proof: [
-      { label: "Skill Issue, 2nd at Hack@GIKI", href: "#work" },
+      { label: "Skill Issue, 2nd at Hack@GIKI", href: "#skill-issue" },
       { label: "GIKI Wallet padel screens", href: "#experience" },
     ],
   },
@@ -47,8 +47,8 @@ export const strengths: Strength[] = [
     line: "Serverless backends, storage, speech, and vision services wired into working products.",
     tools: ["AWS Lambda", "DynamoDB", "S3", "Azure AI Vision", "Entra ID"],
     proof: [
-      { label: "Awaaz Order on AWS", href: "#work" },
-      { label: "EcoBite on Azure", href: "#work" },
+      { label: "Awaaz Order on AWS", href: "#awaaz-order" },
+      { label: "EcoBite on Azure", href: "#ecobite" },
     ],
   },
   {
@@ -56,7 +56,7 @@ export const strengths: Strength[] = [
     line: "Surveys, statistics, and models that answer a question someone actually asked.",
     tools: ["Python", "Pandas", "SQL", "k-means", "Chi-square"],
     proof: [
-      { label: "GIKI-Connect", href: "#work" },
+      { label: "GIKI-Connect", href: "#giki-connect" },
       { label: "Water potability model", href: "https://github.com/Saadia-Asghar/water-probability-project" },
     ],
   },

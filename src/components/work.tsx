@@ -58,12 +58,13 @@ function ProjectCard({ project }: { project: Project }) {
 
   return (
     <article
+      id={project.slug}
       ref={card}
       onMouseMove={onMove}
       onMouseLeave={() => {
         if (card.current) card.current.style.transform = "";
       }}
-      className={`${project.span} tilt-card flex flex-col ${project.scene === "voice" ? "lg:grid lg:grid-cols-2" : ""} overflow-hidden rounded-[2rem] border border-[#1a1228]/10 bg-[#fffaf3]`}
+      className={`${project.span} tilt-card flex scroll-mt-36 flex-col ${project.scene === "voice" ? "lg:grid lg:grid-cols-2" : ""} overflow-hidden rounded-[2rem] border border-[#1a1228]/10 bg-[#fffaf3]`}
     >
       <Diorama scene={project.scene} />
       <div className="flex flex-1 flex-col p-5 md:p-6">
